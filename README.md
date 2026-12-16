@@ -13,7 +13,7 @@ The project demonstrates strong understanding of **OOP principles**, **data hand
       -Transaction handling system
 
 ## Tech Stack
-   **Frontend**: HTML, CSS, JavaScript 
+   **Frontend**: HTML, CSS, JavaScript   
    **Backend**: Node.js, Express 
    **Database**: MySQL
    **Languages**: C++
