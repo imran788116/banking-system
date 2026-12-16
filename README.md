@@ -25,11 +25,25 @@ The project demonstrates strong understanding of **OOP principles**, **data hand
    **Polymorphism** → Flexible transaction handling  
 
 ## Project Structure/Architecture
-    BankingSystem
-      │── frontend/
-      │── backend/
-      │── .gitignore
-      │── README.md
+    banking_system/
+      ├── backend/
+      │   ├── .vscode/
+      │   ├── package-lock.json
+      │   ├── package.json
+      │   └── server.js
+      ├── frontend/
+      │   ├── .vscode/
+      │   ├── a.exe
+      │   ├── account.dat
+      │   ├── clock.js
+      │   ├── home.html
+      │   ├── index.html
+      │   ├── main.cpp
+      │   ├── package-lock.json
+      │   ├── package.json
+      │   └── server.js
+      ├── .gitignore
+      └── README.md
 [![Architecture diagram of imran788116/banking-system](https://gitdiagram.com/imran788116/banking-system/diagram.png)](https://gitdiagram.com/imran788116/banking-system?utm_source=readme&utm_medium=picture)
 
 ## How to Run
