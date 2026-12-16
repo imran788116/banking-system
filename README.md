@@ -24,13 +24,13 @@ The project demonstrates strong understanding of **OOP principles**, **data hand
 * **Inheritance** → Different account types (if implemented)
 * **Polymorphism** → Flexible transaction handling
 
-📂 Project Structure
+📂 Project Structure/Architecture
 BankingSystem/
 │── frontend/
 │── backend/
 │── .gitignore
 │── README.md
-
+[![Architecture diagram of imran788116/banking-system](https://gitdiagram.com/imran788116/banking-system/diagram.png)](https://gitdiagram.com/imran788116/banking-system?utm_source=readme&utm_medium=picture)
 
 ⚙️ How to Run
 
