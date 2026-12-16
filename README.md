@@ -1,30 +1,30 @@
-### Banking System (OOP Based)
+# Banking System (OOP Based)
 
-### Overview
+## Overview
 A **Banking System application** developed using Object-Oriented Programming concepts. It allows users to perform core banking operations such as account creation, deposit, withdrawal, and balance inquiry.
 The project demonstrates strong understanding of **OOP principles**, **data handling**, and **full-stack integration**
 
-# Features
-   -Create new bank account
-   -Deposit money
-   -Withdraw money
-   -Check account balance
-   -View all accounts
-   -Transaction handling system
+## Features
+   ###-Create new bank account
+   ###-Deposit money
+   ###-Withdraw money
+   ###-Check account balance
+   ###-View all accounts
+   ###-Transaction handling system
 
-# Tech Stack
+## Tech Stack
    ### **Frontend**: HTML, CSS, JavaScript 
    ### **Backend**: Node.js, Express 
    ### **Database**: MySQL
    ### **Languages**: C++
 
-# OOP Concepts Used
+## OOP Concepts Used
    ### **Encapsulation** → Secured account data and operations
    ### **Abstraction** → Simplified user interactions
    ### **Inheritance** → Different account types (if implemented)
    ### **Polymorphism** → Flexible transaction handling
 
-# Project Structure/Architecture
+## Project Structure/Architecture
    ### BankingSystem
       │── frontend/
       │── backend/
