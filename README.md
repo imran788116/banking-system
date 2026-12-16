@@ -12,13 +12,13 @@ The project demonstrates strong understanding of **OOP principles**, **data hand
    -View all accounts
    -Transaction handling system
 
-### Tech Stack
-   ## **Frontend**: HTML, CSS, JavaScript 
-   ## **Backend**: Node.js, Express 
-   ## **Database**: MySQL
-   ## **Languages**: C++
+# Tech Stack
+   ### **Frontend**: HTML, CSS, JavaScript 
+   ### **Backend**: Node.js, Express 
+   ### **Database**: MySQL
+   ### **Languages**: C++
 
-### OOP Concepts Used
+# OOP Concepts Used
    ## **Encapsulation** → Secured account data and operations
    ## **Abstraction** → Simplified user interactions
    ## **Inheritance** → Different account types (if implemented)
