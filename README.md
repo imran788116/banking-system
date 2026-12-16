@@ -19,10 +19,10 @@ The project demonstrates strong understanding of **OOP principles**, **data hand
    **Languages**: C++
 
 ## OOP Concepts Used
-   **Encapsulation** → Secured account data and operations
-   **Abstraction** → Simplified user interactions
-   **Inheritance** → Different account types (if implemented)
-   **Polymorphism** → Flexible transaction handling
+   **Encapsulation** → Secured account data and operations  
+   **Abstraction** → Simplified user interactions  
+   **Inheritance** → Different account types (if implemented)  
+   **Polymorphism** → Flexible transaction handling  
 
 ## Project Structure/Architecture
     BankingSystem
