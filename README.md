@@ -13,16 +13,16 @@ The project demonstrates strong understanding of **OOP principles**, **data hand
       -Transaction handling system
 
 ## Tech Stack
-       **Frontend**: HTML, CSS, JavaScript 
-       **Backend**: Node.js, Express 
-       **Database**: MySQL
-       **Languages**: C++
+   **Frontend**: HTML, CSS, JavaScript 
+   **Backend**: Node.js, Express 
+   **Database**: MySQL
+   **Languages**: C++
 
 ## OOP Concepts Used
-       **Encapsulation** → Secured account data and operations
-       **Abstraction** → Simplified user interactions
-       **Inheritance** → Different account types (if implemented)
-       **Polymorphism** → Flexible transaction handling
+   **Encapsulation** → Secured account data and operations
+   **Abstraction** → Simplified user interactions
+   **Inheritance** → Different account types (if implemented)
+   **Polymorphism** → Flexible transaction handling
 
 ## Project Structure/Architecture
     BankingSystem
