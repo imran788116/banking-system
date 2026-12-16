@@ -13,10 +13,10 @@ The project demonstrates strong understanding of **OOP principles**, **data hand
 * 🔄 Transaction handling system
 
 🛠️ Tech Stack
-* **Frontend**: HTML, CSS, JavaScript *(if used)*
-* **Backend**: Node.js, Express *(if used)*
-* **Database**: MySQL / File Handling *(based on your implementation)*
-* **Languages**: C / C++
+* **Frontend**: HTML, CSS, JavaScript 
+* **Backend**: Node.js, Express 
+* **Database**: MySQL
+* **Languages**: C++
 
 🧠 OOP Concepts Used
 * **Encapsulation** → Secured account data and operations
