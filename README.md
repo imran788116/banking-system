@@ -14,7 +14,7 @@ The project demonstrates strong understanding of **OOP principles**, **data hand
 
 ## Tech Stack
    **Frontend**: HTML, CSS, JavaScript   
-   **Backend**: Node.js, Express 
+   **Backend**: Node.js, Express   
    **Database**: MySQL
    **Languages**: C++
 
