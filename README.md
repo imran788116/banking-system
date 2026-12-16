@@ -1,18 +1,18 @@
 🏦 Banking System (OOP Based)
 
-📌 Overview
+### Overview
 This project is a **Banking System application** developed using Object-Oriented Programming concepts. It allows users to perform core banking operations such as account creation, deposit, withdrawal, and balance inquiry.
 The project demonstrates strong understanding of **OOP principles**, **data handling**, and **full-stack integration**
 
-🚀 Features
-* 🆕 Create new bank account
-* 💰 Deposit money
-* 💸 Withdraw money
-* 📊 Check account balance
-* 📋 View all accounts
-* 🔄 Transaction handling system
+### Features
+   -Create new bank account
+   -Deposit money
+   -Withdraw money
+   -Check account balance
+   -View all accounts
+   -Transaction handling system
 
-🛠️ Tech Stack
+### Tech Stack
 * **Frontend**: HTML, CSS, JavaScript 
 * **Backend**: Node.js, Express 
 * **Database**: MySQL
@@ -25,22 +25,21 @@ The project demonstrates strong understanding of **OOP principles**, **data hand
 * **Polymorphism** → Flexible transaction handling
 
 📂 Project Structure/Architecture
-BankingSystem/
+BankingSystem
 │── frontend/
 │── backend/
 │── .gitignore
 │── README.md
 [![Architecture diagram of imran788116/banking-system](https://gitdiagram.com/imran788116/banking-system/diagram.png)](https://gitdiagram.com/imran788116/banking-system?utm_source=readme&utm_medium=picture)
 
-⚙️ How to Run
-
-🔹 For C/C++ Version
+### How to Run
+## For C/C++ Version
 1. Compile the code:
    g++ main.cpp -o banking
 2. Run:
    ./banking
 
-🔹 For Web Version (Node.js)
+## For Web Version (Node.js)
 1. Install dependencies:
    npm install
 2. Start server:
@@ -53,7 +52,7 @@ BankingSystem/
 
 
 
-🔗 GitHub Repository
+### GitHub Repository
 
 https://github.com/imran788116/banking-system/
 
